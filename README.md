@@ -15,6 +15,15 @@ systems by actually running them.
 
 ---
 
+## 📰 Recent News
+
+- **[Nov 2026]** 🎉 Our paper *"Beyond Access: Understanding How LLM Interaction
+  Supports Security Reasoning in Code Analysis"* has been conditionally accepted to
+  **ACM IUI 2027** (the 32nd ACM Conference on Intelligent User Interfaces),
+  Helsinki, Finland, February 8–11, 2027.
+
+---
+
 ## 🔬 Research Interests
 
 - **Security of Physical AI / cyber-physical systems** — protecting the perception,
@@ -29,6 +38,17 @@ systems by actually running them.
 - **Malware analysis** and offensive/defensive security education (cyber ranges).
 - **Cybersecurity education** — interaction-first labs, agent-native testbeds, and
   curriculum design (incl. NSF-aligned program development).
+
+---
+
+## 📄 Publications
+
+- Cooper Dean, Brian Almaguer, Tran Ngoc Bao Huynh, Zhihao Zhang, Huirong Fu,
+  Xiaomei Zhang, Younghee Park, Darrin Hanna, Yao Qiang, **Anyi Liu**, Xiaoyan Sun,
+  and Jun Dai. **Beyond Access: Understanding How LLM Interaction Supports Security
+  Reasoning in Code Analysis.** In *Proceedings of the 32nd ACM Conference on
+  Intelligent User Interfaces (IUI '27)*, Helsinki, Finland, February 8–11, 2027.
+  *(Conditionally accepted.)*
 
 ---
 
