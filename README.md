@@ -18,7 +18,7 @@ systems by actually running them.
 ## 📰 Recent News
 
 - **[Nov 2026]** 🎉 Our paper *"Beyond Access: Understanding How LLM Interaction
-  Supports Security Reasoning in Code Analysis"* has been conditionally accepted to
+  Supports Security Reasoning in Code Analysis"* will appear at
   **ACM IUI 2027** (the 32nd ACM Conference on Intelligent User Interfaces),
   Helsinki, Finland, February 8–11, 2027.
 
@@ -48,7 +48,7 @@ systems by actually running them.
   and Jun Dai. **Beyond Access: Understanding How LLM Interaction Supports Security
   Reasoning in Code Analysis.** In *Proceedings of the 32nd ACM Conference on
   Intelligent User Interfaces (IUI '27)*, Helsinki, Finland, February 8–11, 2027.
-  *(Conditionally accepted.)*
+  *(To appear.)*
 
 ---
 
